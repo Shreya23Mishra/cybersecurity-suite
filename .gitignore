@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pyo
+.env
+password_vault/vault.db
+.vscode/
+.DS_Store
